@@ -1,0 +1,1 @@
+Extracts swap thresholds and cron schedules from a YAML file, prints a markdown alert table, and exits cleanly whenever SIGPIPE triggers.
