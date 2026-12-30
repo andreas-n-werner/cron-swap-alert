@@ -1,0 +1,8 @@
+*.tar.gz
+.env
+.ruff_cache/
+.vscode/
+.cache/
+dist/
+node_modules/
+*.swo
